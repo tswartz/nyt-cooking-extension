@@ -13,6 +13,12 @@
     {
       "matches": ["https://*.nytimes.com/*", "http://*.nytimes.com/*"],
       "js": ["content-script.js"]
+    },
+    {
+      "matches": ["https://*.nytimes.com/*", "http://*.nytimes.com/*"],
+      "js": ["comment-intercept.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
     }
   ],
   "manifest_version": 3
